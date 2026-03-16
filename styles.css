@@ -4,17 +4,31 @@
 
 body {
   margin: 0;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  padding: 24px 0 40px;
   background: #e6e6e6;
   font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 30px;
+}
+
+.layout {
+  margin-bottom: 40px;
+}
+
+.layout h2 {
+  width: 606.72px;
+  margin: 0 auto 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #999999;
 }
 
 .board {
   width: 606.72px;
   height: 462px;
+  margin: 0 auto;
   background: #4a73bf;
   display: flex;
   flex-direction: column;
